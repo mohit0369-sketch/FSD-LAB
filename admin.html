@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>👨‍💼 Admin Panel</h1>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <div id="dashboard" style="display:none;">
+
+        <hr>
+
+        <h2>Election Dashboard</h2>
+
+        <table>
+
+            <tr>
+                <th>Candidate</th>
+                <th>Votes</th>
+            </tr>
+
+            <tr>
+                <td>Candidate A</td>
+                <td id="voteA">0</td>
+            </tr>
+
+            <tr>
+                <td>Candidate B</td>
+                <td id="voteB">0</td>
+            </tr>
+
+            <tr>
+                <td>Candidate C</td>
+                <td id="voteC">0</td>
+            </tr>
+
+            <tr>
+                <td>Candidate D</td>
+                <td id="voteD">0</td>
+            </tr>
+
+            <tr>
+                <td>Candidate E</td>
+                <td id="voteE">0</td>
+            </tr>
+
+        </table>
+
+        <h2 id="winner"></h2>
+
+        <button onclick="refreshData()">
+            🔄 Refresh Results
+        </button>
+
+        <button onclick="resetElection()">
+            ❌ Reset Election
+        </button>
+
+    </div>
+
+    <h3 id="msg"></h3>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
