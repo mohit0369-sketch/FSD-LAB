@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🗳️ Online Voting System</h1>
+
+    <button id="darkBtn" onclick="darkMode()">
+        🌙 Dark Mode
+    </button>
+
+    <hr>
+
+    <h2>Voter Details</h2>
+
+    <label>Full Name</label>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter your full name"
+    >
+
+    <label>Age</label>
+
+    <input
+        type="number"
+        id="age"
+        placeholder="Enter your age"
+    >
+
+    <hr>
+
+    <h2>Select Candidate</h2>
+
+    <div class="candidate">
+
+        <label>
+            <input
+                type="radio"
+                name="candidate"
+                value="Candidate A"
+            >
+            Candidate A
+        </label>
+
+    </div>
+
+    <div class="candidate">
+
+        <label>
+            <input
+                type="radio"
+                name="candidate"
+                value="Candidate B"
+            >
+            Candidate B
+        </label>
+
+    </div>
+
+    <div class="candidate">
+
+        <label>
+            <input
+                type="radio"
+                name="candidate"
+                value="Candidate C"
+            >
+            Candidate C
+        </label>
+
+    </div>
+
+    <div class="candidate">
+
+        <label>
+            <input
+                type="radio"
+                name="candidate"
+                value="Candidate D"
+            >
+            Candidate D
+        </label>
+
+    </div>
+
+    <div class="candidate">
+
+        <label>
+            <input
+                type="radio"
+                name="candidate"
+                value="Candidate E"
+            >
+            Candidate E
+        </label>
+
+    </div>
+
+    <br>
+
+    <button id="voteBtn" onclick="vote()">
+        Submit Vote
+    </button>
+
+    <button id="resetBtn" onclick="resetElection()">
+        Reset Election
+    </button>
+
+    <hr>
+
+    <h2>Voting Result</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Candidate</th>
+
+                <th>Votes</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>Candidate A</td>
+
+                <td id="voteA">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Candidate B</td>
+
+                <td id="voteB">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Candidate C</td>
+
+                <td id="voteC">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Candidate D</td>
+
+                <td id="voteD">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Candidate E</td>
+
+                <td id="voteE">0</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <h2 id="totalVotes">
+
+        Total Votes : 0
+
+    </h2>
+
+    <h2 id="winner">
+
+        Winner : -
+
+    </h2>
+
+    <h3 id="dateTime">
+
+    </h3>
+
+    <h2 id="message">
+
+    </h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
