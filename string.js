@@ -1,70 +1,113 @@
-let str="Welcome to jungle";
-console.log(str.toUpperCase());
-console.log(str.toLowerCase());
-console.log(str);
+console.log("=====String Methods=====");
+let str = "Welcome JavaScript";
+console.log("Upper Case = ",str.toUpperCase());
+console.log("Lower Case = ",str.toLowerCase());
+console.log("Character at index 3 = ",str.charAt(3));
+console.log("Index of Java = ",str.indexOf("Java"));
+
+let message = "JavaScript is easy. JavaScript is powerful.";
+console.log(
+    "Last Index = ",
+    message.lastIndexOf("JavaScript")
+);
+console.log(
+    "Slice = ",
+    str.slice(0,7)
+);
+let data = "HTML,CSS,JavaScript";
+let result = data.split(",");
+console.log("split = ",result);
+
+let text = "I love Java";
+console.log(
+    text.replace("Java","JavaScript")
+);
+
+let first = "Mohit";
+let last = "Jangra";
+console.log(
+    first.concat(" ",last)
+);
 
 
-//3.charAt
-console.log("3 character is :",str.charAt(4));
+console.log("\n====INCLUDES====");
+let course = "JavaScript";
+console.log(
+    course.includes("Script")
+);
+console.log(
+    course.includes("Python")
+);
 
-
-
-//4.last index
-let java="javascript";
-console.log("last index of java :",str.indexOf(java))
-
-
-//slicing
-let message="Helloguys";
-console.log("Slice=",message.slice(0,5))
-
-
-//split 
-let data ="HTML,CSS,Javascript";
-let result=data.split(",");
-console.log("Split",result);
-
-
-//replace 
-let text="I love Java";
-console.log(text.replace("Java","Javascript"));
-
-
-//includes
-let name=("CSS,CAT,RAT")
-console.log(name.includes("CSS"));
-
-//Array Object
-console.log("/n======Array Methods======")
-
-let numbers=[10,20,30,40,50];
+console.log("\n====Array Objects====");
+let numbers = [10,20,30,40,50];
 console.log(numbers);
+console.log(numbers[0]);
+console.log(numbers[4]);
 
+console.log("\n====Array Methods====");
+numbers.push(60);
+console.log("After push = ",numbers);
+numbers.pop();
+console.log("After pop = ",numbers);
 numbers.unshift(5);
-console.log("After Unshift =",numbers);
-
-numbers.shift()
-numbers.shift()
-console.log("After Shift=",numbers);
+console.log("After unshift = ",numbers);
+numbers.shift();
+console.log("After shift = ",numbers);
 
 
-//date
-let date=new Date();
+console.log("\n====Date====");
+let date = new Date();
+
 console.log(date);
-console.log("Year :",date.getFullYear());
-console.log("Month :",date.getMonth()+1);
-console.log("Date :",date.getDate());
-console.log("Time",date.getHours(),":",date.getMinutes());
+
+console.log(
+    "Year = ",
+    date.getFullYear()
+);
+console.log(
+    "Month = ",
+    date.getMonth()
+);
+console.log(
+    "Date = ",
+    date.getDate()
+);
 
 
-let arr=[1,2,4,7,9,7];
-//Minimum Value
-console.log("Min",Math.min(...arr));
+console.log("\n====Maths Object====");
+console.log("PI: ",Math.PI);
+console.log(
+    "Square Root: ",
+    Math.sqrt(16)
+);
 
-//Maximum Value
-console.log("Max",Math.max(...arr));
+console.log(
+    "Minimum: ",
+    Math.min(16,34,78)
+);
 
-//Round
-console.log("Round",Math.round(7.6));
+console.log(
+    "Maximum: ",
+    Math.max(16,34,78)
+);
 
-//
+console.log(
+    "Round: ",
+    Math.round(8.9)
+);
+
+console.log(
+    "Floor: ",
+    Math.floor(2.6)
+);
+
+console.log(
+    "Ceil: ",
+    Math.ceil(2.6)
+);
+
+console.log(
+    "Power: ",
+    Math.pow(4,3)
+);
